@@ -1,0 +1,19 @@
+{
+  "version": "0.1.6",
+  "notes": "- Mac: Selah Timer is now signed by Bitcognit Ltd and checked by Apple, so it installs and opens with no security warning.",
+  "pub_date": "2026-12-10T15:56:25.520Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSUg1WmViSEM2REhwQUFRRmJBeE4zQkh6cnVQb2tKTmxQZ2NXMHlSNWQzd0Z2SEwxVmxIQXhzNUY3L3RqZXdZWk9TVjFVcjNOS2gzMm00REF0YTl4MDlFK00xL2x6bXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE4MTEzCWZpbGU6U2VsYWggVGltZXIuYXBwLnRhci5negl2ZXJzaW9uOjAuMS42CkpmYUxqMHJiMUppRThUU2FWVW9rMWVDY1owUXVQNTF3U3RJYmtobU1OVTV5eXl2Yk10dloyWjdDUW93TWFqYUhuUXA5UE1pVzZiTTY5QzBjQk9ja0N3PT0K",
+      "url": "https://raw.githubusercontent.com/devpanther/selah-timer-downloads/main/SelahTimer-mac.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSUg1WmViSEM2REhwQUFRRmJBeE4zQkh6cnVQb2tKTmxQZ2NXMHlSNWQzd0Z2SEwxVmxIQXhzNUY3L3RqZXdZWk9TVjFVcjNOS2gzMm00REF0YTl4MDlFK00xL2x6bXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE4MTEzCWZpbGU6U2VsYWggVGltZXIuYXBwLnRhci5negl2ZXJzaW9uOjAuMS42CkpmYUxqMHJiMUppRThUU2FWVW9rMWVDY1owUXVQNTF3U3RJYmtobU1OVTV5eXl2Yk10dloyWjdDUW93TWFqYUhuUXA5UE1pVzZiTTY5QzBjQk9ja0N3PT0K",
+      "url": "https://raw.githubusercontent.com/devpanther/selah-timer-downloads/main/SelahTimer-mac.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTSUg1WmViSEM2RExMNkw5TzVJWGcwdVp0bngyUXRqL2FzVFVub0hTVXdiaTZFeU5UbUczYVk3Zm5qWGY0a0pLRjlEUXd1ZmtvaWpwdjYvVkNHWkpSREpuTmhMaXFnc2cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTE2NTAwCWZpbGU6U2VsYWggVGltZXJfMC4xLjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42Cnh1Y3NXOWZtQi9xODVLUnRlNnROYzM0MHB1Tm5ramxFdk1HdmpZVUJmTFdDWFpQRUtvc25EbTFoQTdKT2hVUjhCckU4aDIyTjdXL0pzN3BqMURMYkRnPT0K",
+      "url": "https://raw.githubusercontent.com/devpanther/selah-timer-downloads/main/SelahTimer-windows-setup.exe"
+    }
+  }
+}
